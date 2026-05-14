@@ -145,3 +145,4 @@ MIT — see [LICENSE](LICENSE).
 Incorporates code from:
 - [ggml](https://github.com/ggerganov/ggml) — Copyright (c) 2023-2026 The ggml authors
 - [mistral.rs](https://github.com/EricLBuehler/mistral.rs) — Copyright (c) 2024 Eric Buehler
+# llama.rs

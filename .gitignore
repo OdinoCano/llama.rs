@@ -1,0 +1,20 @@
+# Rust/Cargo
+target/
+patches/*/target/
+patches/*/Cargo.lock
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*~
+opencode.json
+
+# Other
+.claude
