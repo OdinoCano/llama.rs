@@ -1,0 +1,41 @@
+[package]
+name = "llama-cpp"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "llama-run"
+path = "src/bin/llama_run.rs"
+
+[[bin]]
+name = "llama-chat"
+path = "src/bin/llama_chat.rs"
+
+[dependencies]
+regex = "1"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+mistralrs-core = { version = "0.8", default-features = false }
+candle-core = "0.10"
+indexmap = "2"
+either = "1"
+futures = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.8"
+lazy_static = "1.4"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[features]
+default = []
+metal = ["mistralrs-core/metal"]
+cuda = ["mistralrs-core/cuda"]
+
+[patch.crates-io]
+candle-kernels = { path = "patches/candle-kernels-0.10.2" }
+mistralrs-core = { path = "patches/mistralrs-core-0.8.1" }
+mistralrs-quant = { path = "patches/mistralrs-quant-0.8.1" }
